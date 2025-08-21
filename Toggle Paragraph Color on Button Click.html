@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toggle Paragraph Color on Button Click</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    body{
+        text-align: center;
+    }
+    #Paragraph {
+        margin-top: 15%;
+        font-size: xx-large;
+    }
+    #btn{
+        background-color: green;
+        color: white;
+        border-radius: 5px;
+        margin-top: 10px;
+        padding: 5px;
+    }
+</style>
+
+<body>
+    <p id="Paragraph"><b>Sejal Raviraj Gaikwad</b></p>
+    <button id="btn">Click Me</button>
+
+    <script>
+        document.getElementById('btn').onclick = Color;
+        function Color() {
+            const paragraph = document.getElementById('Paragraph');
+            if (paragraph.style.color == "red") {
+                paragraph.style.color = "black";
+            } 
+            else {
+                paragraph.style.color = "red";
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

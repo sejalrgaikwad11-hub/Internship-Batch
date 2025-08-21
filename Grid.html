@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+</head>
+<style>
+    h1{
+        text-align: center;
+    }
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: 100px 100px 100px;5
+    }
+    .grid-item{
+        border: 1px solid #000;
+        display: grid;
+        grid-template-rows: repeat(2, 1fr);
+    }
+    .sejal-1{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    .sejal-1 div{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        width: 100%;
+        border:1px solid #000;
+    }
+    .sejal-grid{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .sejal-grid div{
+        border: 1px solid #000;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+    }
+    div{
+        display: flex;
+    }
+    .grid-item div{
+        border: 1px solid #000;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+    }
+</style>
+<body>
+    <h1>Grid Layout</h1>
+    <div class="container">
+        <div class="grid-item">1</div>
+        <div class="grid-item">2</div>
+        <div class="grid-item sejal-1">
+            <div>3</div>
+            <div>4</div>
+        </div>
+        <div class="grid-item">5</div>
+        <div class="grid-item sejal-grid">
+            <div>6</div>
+            <div>7</div>
+            <div>8</div>
+            <div>9</div>
+        </div>
+        <div class="grid-item">10</div>
+        <div class="grid-item">
+            <div>11</div>
+            <div>12</div>
+        </div>
+        <div class="grid-item">13</div>
+        <div class="grid-item">14</div>
+    </div>
+</body>
+</html>

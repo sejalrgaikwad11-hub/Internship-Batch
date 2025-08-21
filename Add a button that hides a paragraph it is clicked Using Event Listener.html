@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add a button that hides/shows a paragraph every time it is clicked Using Event Listener</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    body {
+        display: block;
+        justify-content: center;
+        text-align: center;
+        margin: 20%;
+    }
+
+    #para {
+        font-size: larger;
+    }
+</style>
+
+<body>
+    <p id="para">This is a paragraph that will be shown or hidden when the button is clicked.</p>
+    <button id="toggleBtn" class="btn btn-dark">Hide Paragraph</button>
+
+    <script>
+        const button = document.getElementById("toggleBtn");
+        const paragraph = document.getElementById("para");
+
+        button.addEventListener("click", function () {
+            if (paragraph.style.display === "none") {
+                paragraph.style.display = "block";
+                button.textContent = "Hide Paragraph";
+            } else {
+                paragraph.style.display = "none";
+                button.textContent = "Show Paragraph";
+            }
+        });
+    </script>
+</body>
+
+</html>

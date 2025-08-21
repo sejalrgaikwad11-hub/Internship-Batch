@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    .navbar-brand img {
+        height: 100px;
+        width: 100px;
+    }
+</style>
+
+<body>
+    <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#"><img src="Sejal Logo.png" alt="logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#About">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Project">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#Contant">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="container-fluid text-center" style="justify-items: center; padding: 15%; background-color: navy;">
+        <div class="header text-white">
+            <h1>Hi, I'am Sejal Gaikwad</h1>
+        </div>
+        <div class="list text-white" style="display: flex;">
+            <p>Computer Engineer</p>
+            <ul>
+                <li>Web Developer</li>
+            </ul>
+            <ul>
+                <li>Designer</li>
+            </ul>
+        </div>
+        <button class="btn btn-primary">View My Work</button>
+    </div>
+    <div class="container shadow">
+        <section id="About">
+            <div class="row">
+                <div class="col-sm-12 col-md-6">
+                    <h1 class="text-center mt-5 mb-5">About Me</h1>
+                    <p>Hello! I'm completed 2nd year in Computer Branch. I learn various
+                        languages like C, C++, Java, HTML, CSS, etc. I love working on projects
+                        that challenge my problem-solving skills and allow me to apply
+                        theoretical concepts in practical scenarios.I love HTML and CSS these
+                        languages. I create a website using HTML,CSS,Bootsrap. I am also
+                        interested in create the websites.
+                    </p>
+                </div>
+                <div class="col-sm-12 col-md-6 mt-5">
+                    <img src="WhatsApp Image 2024-12-18 at 12.26.15 PM.jpeg" alt="img" height="450" width="300">
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class="container-fluid">
+        <section id="Project">
+            <h1 class="heading text-center p-5">Projects</h1>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <img src="Project 1.png" alt="image" class="img-fluid">
+                        <div class="card-title">
+                            <h3>Project One</h3>
+                            <p>A simple website using HTML, CSS and Bootstrap.</p>
+                            <button class="btn btn-primary">View Project</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <img src="Project 2.png" class="img-fluid">
+                        <div class="card-title">
+                            <h3>Project Two</h3>
+                            <p>A responsive cards using bootstrap.</p>
+                            <button class="btn btn-primary">View Project</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="card">
+                        <img src="Project 3.png" alt="image" class="img-fluid">
+                        <div class="card-title">
+                            <h3>Project Three</h3>
+                            <p>A complete landing page.</p>
+                            <button class="btn btn-primary">View Project</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div id="Contact" class="container my-5">
+
+        <h2 class="text-center mb-4">Contact Me</h2>
+        <div class="row  justify-content-center text-center">
+
+            <div class=" forms col-md-8">
+                <form class="p-4 border rounded shadow-sm bg-light">
+                    <div class="mb-3">
+                        <label for="Enter Your Name">Enter Your Name</label><br>
+                        <input type="text" name="Enter Your Name"><br>
+                    </div><br>
+                    <div class="mb-3">
+                        <label for="email">Email address</label><br>
+                        <input type="email" id="email"><br>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message">Your Message</label><br>
+                        <textarea class="form-control" id="message" rows="4"></textarea><br>
+                    </div>
+                    <button class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center px-4 my-4 p-5">
+        <div class="container">
+            <p>2025 Sejal Gaikwad | All Rights reserved.</p>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous">
+    </script>
+</body>
+
+</html>

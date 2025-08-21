@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Interval Text</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    #text{
+        margin-left: 20px;
+    }
+    #heading{
+        margin-left: 20px;
+        margin-top: 20px;
+    }
+</style>
+<body>
+    <h3 id="heading">Set Interval Method</h3>
+    <button class="btn btn-primary m-4" onclick="IntervalStop()">Click to Stop</button>
+    <p id="text"></p>
+
+    <script>
+        const myInterval = setInterval(delay,1000);
+        function delay() {
+            document.getElementById("text");
+            text.innerHTML += "setInterval method<br>"
+        }
+        function IntervalStop() {
+            clearInterval(myInterval);
+        }
+    </script>
+</body>
+</html>

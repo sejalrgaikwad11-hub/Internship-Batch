@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Interval Image</title>
+</head>
+<style>
+    body {
+        justify-content: center;
+        text-align: center;
+        align-content: center;
+    }
+</style>
+
+<body>
+    <img id="image" src="Strawberry.jpg" alt="image" height="700px" width="50%">
+    <script>
+        var images = ["Strawberry.jpg", "Mango.jpg", "Kiwi.jpg"];
+        var index = 0;
+        setInterval(slideImage, 1000);
+        function slideImage() {
+            document.getElementById("image").src = images[index];
+            index++;
+            if (index >= images.length) {
+                index = 0;
+            }
+        }
+    </script>
+</body>
+
+</html>

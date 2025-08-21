@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swap Two Variables (With Using and Without Using Third Variable)</title>
+</head>
+
+
+<body>
+    <script>
+        var x = 10;
+        var y = 20;
+        var z;
+
+        console.log("Before swap: x =", x, ", y =", y);
+
+        // z = x;
+        // x = y;
+        // y = z;
+
+        // console.log("After swap using third variable: x =", x, ", y =", y);
+
+
+        x = x + y;
+        y = x - y;
+        x = x - y;
+
+        console.log("After swap without using third variable: x =", x, ", y =", y);
+    </script>
+</body>
+
+</html>

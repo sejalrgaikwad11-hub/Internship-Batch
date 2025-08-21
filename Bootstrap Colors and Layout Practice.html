@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Colors and Layout Practice</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    .col-4,.col-6{
+        border: 1px solid black;
+        text-align: center;
+    }
+    .col-4 img{
+        padding: 20px;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="row mt-5">
+            <div class="col-4 bg-info text-dark">
+                <img src="Mountain Sunset.jpg" alt="image" width="200" height="200">
+                <p><h2>Mountain Sunset</h2>
+                During a sunset, mountain peaks lose sunlight later than areas around them</p>
+            </div>
+            <div class="col-4 bg-primary text-dark">
+                <img src="Beach Paradise.jpg" alt="image" height="200" width="200">
+                <p><h2>Beach Paradise</h2>
+                Paradise Beach, also known as Plage Paradiso, is a secluded and unspoiled beach
+                in Chunnambar, near Pondicherry, in India</p>
+            </div>
+            <div class="col-4 bg-info text-dark">
+                <img src="City Lights.jpg" alt="image" height="200" width="200">
+                <p><h2>City Lights</h2>
+                City Lights is a 1931 American synchronized sound romantic comedy-drama film 
+                written, produced, directed by, and starring Charlie Chaplin</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-6 bg-secondary text-white p-5">
+                <p><h2>HTML</h2>HTML is HyperText Markup Language the standard language for creating web
+                pages. It provides the structure and content of a webpage, using a series 
+                of elements and tags that browsers interpret to display information. These 
+                elements, like headings, paragraphs, and images, are arranged to present 
+                content in a meaningful way.</p>
+            </div>
+            <div class="col-6 bg-dark text-white p-5">
+                <p><h2>CSS</h2>Cascading Style Sheets (CSS) is a stylesheet language used 
+                to describe the presentation of a document written in HTML or XML 
+                (including XML dialects such as SVG, MathML or XHTML). CSS describes how 
+                elements should be rendered on screen, on paper, in speech, or on other 
+                media.</p>
+            </div>
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

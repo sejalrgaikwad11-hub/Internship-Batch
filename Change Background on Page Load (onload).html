@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Background on Page Load (onload)</title>
+</head>
+<style>
+    .container {
+        border: 2px solid black;
+        width: 500px;
+        height: 200px;
+        margin: 10% auto;
+        border-radius: 20px;
+        text-align: center;
+        align-content: center;
+    }
+</style>
+<body onload="setBackground()">
+    <div class="container">
+        <h1>Welcome to My Page</h1>
+        <p>The background color changes when the page loads.</p>
+        <script>
+            function setBackground() {
+                document.body.style.backgroundColor = "lightgray";
+                alert("Page Loaded Successfully!");
+            }
+        </script>
+    </div>
+</body>
+
+</html>

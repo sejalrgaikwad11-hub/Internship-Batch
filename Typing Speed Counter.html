@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Typing Speed</title>
+</head>
+<style>
+    body {
+        background-color: lightskyblue;
+    }
+
+    .container {
+        border: 2px solid black;
+        height: 400px;
+        width: 500px;
+        text-align: center;
+        align-content: center;
+        margin: 10%;
+        margin-left: 35%;
+        background-color: white;
+        border-radius: 10px;
+    }
+
+    .para {
+        font-size: larger;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <h1>Typing Speed</h1>
+        <textarea id="box" rows="8" cols="40"></textarea>
+        <p class="para">Characters Per Second: <span id="speed">0</span></p>
+
+        <script>
+            let start = null;
+            let chars = 0;
+            const box = document.getElementById("box");
+            const speed = document.getElementById("speed");
+            box.addEventListener("keypress", function () {
+                if (start === null) {
+                    start = Date.now();
+                }
+
+                chars++;
+
+                let now = Date.now();
+                let seconds = (now - start) / 1000;
+
+                speed.textContent = (chars / seconds).toFixed(2);
+            });
+        </script>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>
+            Flex Image Cards with Overlay Text
+        </title>
+    </head>
+    <style>
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .card-item {
+            width: 100%;
+            position: relative;
+            margin: 10px;
+        }
+        .card-image img {
+            width: 100%;
+            height: 300px;
+            text-align: center;
+        }
+        .card-text {
+            width: 100%;
+            position: absolute;
+            top: 10px;
+            color: white;
+            text-align: center;
+        }
+    </style>
+    <body>
+        <div class="cards">
+            <div class="card-item">
+                <div class="card-image">
+                    <img src="Mountain Sunset.jpg" alt="image">
+                </div>
+                <div class="card-text">
+                    <p><h2>Mountain Sunset</h2>
+                    During a sunset, mountain peaks lose sunlight later than 
+                    areas around them</p>
+                </div>
+            </div>
+            <div class="card-item">
+                <div class="card-image">
+                    <img src="Beach Paradise.jpg" alt="image">
+                </div>
+                <div class="card-text">
+                    <p><h2>Beach Paradise</h2>
+                    Paradise Beach, also known as Plage Paradiso, is a secluded and
+                    unspoiled beach in Chunnambar, near Pondicherry, in India</p>
+                </div>
+            </div>
+            <div class="card-item">
+                <div class="card-image">
+                    <img src="City Lights.jpg" alt="image">
+                </div>
+                <div class="card-text">
+                    <p><h2>City Lights</h2>
+                    City Lights is a 1931 American synchronized sound romantic 
+                    comedy-drama film written, produced, directed by, and starring
+                    Charlie Chaplin</p>
+                </div>
+            </div>
+            <div class="card-item">
+                <div class="card-image">
+                    <img src="Forest Retreat.jpg" alt="image">
+                </div>
+                <div class="card-text">
+                    <p><h2>Forest Retreat</h2>
+                    Forestree Retreat offers a perfect blend of comfort, luxury, 
+                    and adventure, set in the heart of nature</p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>

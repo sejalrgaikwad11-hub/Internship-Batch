@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Count Number Of Characters In A String Without Using Length Function</title>
+</head>
+<body>
+    <script>
+        function countCharacters(string) {
+            let count = 0;
+            let i = 0;
+            while (string[i] !== undefined) {
+                count++;
+                i++;
+            }
+            return count;
+        }
+        const string = "Sejal Gaikwad";
+        console.log(countCharacters(string));
+    </script>
+</body>
+</html>

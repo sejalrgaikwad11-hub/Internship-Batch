@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Simple Currency Converter USD to INR</title>
+</head>
+<style>
+    body {
+        font-family: Arial;
+        text-align: center;
+        margin-top: 50px;
+    }
+
+    input, select, button {
+        padding: 10px;
+        margin: 10px;
+        font-size: 16px;
+    }
+
+    #result {
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+</style>
+
+<body>
+    <h2>Currency Converter (USD ⇄ INR)</h2>
+    <input type="number" id="amount" placeholder="Enter amount">
+    <select id="currency">
+        <option value="usd-inr">USD → INR</option>
+        <option value="inr-usd">INR → USD</option>
+    </select>
+    <button onclick="convert()">Convert</button>
+    <div id="result"></div>
+
+    <script>
+        function convert() {
+            const amountInput = document.getElementById("amount").value;
+            const currency = document.getElementById("currency").value;
+            const result = document.getElementById("result");
+            const rate = 83;
+            const amount = parseFloat(amountInput);
+            if (isNaN(amount) || amount <= 0) {
+                result.innerHTML = "Please enter a valid amount.";
+                return;
+            }
+            let converted;
+            if (currency === "usd-inr") {
+                converted = amount * rate;
+                result.innerHTML = `$${amount} = ₹${converted.toFixed(2)}`;
+            } else {
+                converted = amount / rate;
+                result.innerHTML = `₹${amount} = $${converted.toFixed(2)}`;
+            }
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a Grid Layout with Images</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+    }
+    .card-1,.card-2,.card-3{
+        border: 2px solid black;
+        text-align: center;
+        border-radius: 10%;
+        background-color: lightskyblue;
+    }
+    .card-1 img,.card-2 img,.card-3 img{
+        border: 1px solid black;
+        border-radius: 50%;
+        margin: 20px;
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="card-1 m-5 p-2">
+            <img src="Mountain Sunset.jpg" alt="image" height="200" width="200">
+            <p><h2>Mountain Sunset</h2>
+            During a sunset, mountain peaks lose sunlight later than areas around them</p>
+        </div>
+        <div class="card-2 m-5 p-2">
+            <img src="Beach Paradise.jpg" alt="image" height="200" width="200">
+            <p><h2>Beach Paradise</h2>
+            Paradise Beach, also known as Plage Paradiso, is a secluded and unspoiled beach
+            in Chunnambar, near Pondicherry, in India</p>
+        </div>
+        <div class="card-3 m-5 p-2">
+            <img src="City Lights.jpg" alt="image" height="200" width="200">
+            <p><h2>City Lights</h2>
+            City Lights is a 1931 American synchronized sound romantic comedy-drama film 
+            written, produced, directed by, and starring Charlie Chaplin</p>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

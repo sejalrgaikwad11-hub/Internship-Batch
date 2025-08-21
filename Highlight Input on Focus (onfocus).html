@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Highlight Input on Focus</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    .container {
+        border: 2px solid black;
+        width: 500px;
+        height: 400px;
+        margin: 10%;
+        margin-left: 35%;
+    }
+
+    .heading {
+        padding: 50px;
+        text-align: center;
+    }
+
+    #labelName {
+        font-size: large;
+    }
+    #inputName {
+        font-size: large;
+        margin-bottom: 30px;
+    }
+</style>
+
+<body>
+    <div class="container">
+        <h2 class="heading">Highlight Input on Focus</h2>
+        <label for="name" id="labelName" class="form-label">Username:</label>
+        <input type="text" id="inputName" class="form-control" placeholder="Enter your name">
+
+        <script>
+            document.getElementById('inputName').onfocus = borderColor;
+            document.getElementById('inputName').onblur = color;
+            function borderColor() {
+                document.getElementById('inputName').style.borderColor = "blue";
+            }
+            function color() {
+                document.getElementById('inputName').style.borderColor = "grey";
+            }
+        </script>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>

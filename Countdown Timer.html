@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Countdown Timer</title>
+</head>
+<style>
+    body{
+        background-color: pink;
+    }
+    .container{
+        border: 2px solid black;
+        height: 300px;
+        width: 400px;
+        text-align: center;
+        align-content: center;
+        margin: 13%;
+        margin-left: 35%;
+        background-color: white;
+        border-radius: 10px;
+    }
+    
+    #btn{
+        padding: 10px;
+        border-radius: 10px;
+        background-color: black;
+        color: white;
+        font-size: medium;
+    }
+    #countdown{
+        font-size: x-large;
+    }
+</style>
+<body>
+    <div class="container">
+        <h1 class="heading">Countdown Timer</h1>
+        <p id="countdown">10</p>
+        <button id="btn" onclick="startCountdown()">Start Countdown</button>
+
+        <script>
+            let timer;
+            function startCountdown() {
+                let count = 10;
+                document.getElementById("countdown").textContent = count;
+                clearInterval(timer);
+                timer = setInterval(function () {
+                    count--;
+                    document.getElementById("countdown").textContent = count;
+
+                    if (count === 0) {
+                        clearInterval(timer);
+                    }
+                }, 1000);
+            }
+        </script>
+    </div>
+</body>
+
+</html>

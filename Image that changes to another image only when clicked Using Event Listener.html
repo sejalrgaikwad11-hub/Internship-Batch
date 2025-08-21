@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make an image that changes to another image only when clicked Using Event Listener</title>
+</head>
+<style>
+    body {
+        justify-content: center;
+        text-align: center;
+        align-content: center;
+        margin: 10%;
+    }
+</style>
+<body>
+    <img id="Image" src="Mango.jpg" alt="Image" width="400">
+
+    <script>
+        const image = document.getElementById("Image");
+
+        const image1 = "Mango.jpg";
+        const image2 = "Strawberry.jpg";
+
+        image.addEventListener("click", function () {
+            if (image.src.endsWith(image1)) {
+                image.src = image2;
+            } else {
+                image.src = image1;
+            }
+        });
+    </script>
+</body>
+
+</html>

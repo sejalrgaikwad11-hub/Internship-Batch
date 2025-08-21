@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Use For In To Calculate The Total Marks</title>
+</head>
+
+<body>
+    <script>
+        let student = { maths: 90, science: 80, english: 70 };
+        let totalMarks = 0;
+        for (let subject in student) {
+            totalMarks = totalMarks + student[subject];
+        }
+        console.log("Total Marks:", totalMarks);
+        document.write("Total Marks: ", totalMarks);
+    </script>
+</body>
+
+</html>

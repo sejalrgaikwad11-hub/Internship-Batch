@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Countdown Timer Using setInterval</title>
+</head>
+
+<body>
+    <h1>Countdown: <span id="countdown">10</span></h1>
+
+    <script>
+        let timeLeft = 10;
+        const countdownElement = document.getElementById('countdown');
+        const timer = setInterval(countdown,1000); 
+        function countdown() {
+            timeLeft--;
+            countdownElement.textContent = timeLeft;
+            if (timeLeft <= 0) {
+                clearInterval(timer);
+                countdownElement.textContent = "Time's up!";
+            }
+        }
+    </script>
+</body>
+
+</html>

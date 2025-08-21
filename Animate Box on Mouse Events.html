@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animate Box on Mouse Events</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    #animatedBox {
+        width: 150px;
+        height: 150px;
+        background-color: cornflowerblue;
+        transition: all 0.5s;
+        margin: 250px auto;
+        border-radius: 10px;
+    }
+
+    .h4 {
+        text-align: center;
+        padding-top: 50px;
+    }
+</style>
+
+<body>
+    <div id="animatedBox">
+        <h4 class="h4">Animated Box</h4>
+    </div>
+
+    <script>
+        document.getElementById('animatedBox').onmouseover = changeSize;
+        document.getElementById('animatedBox').onmouseout = originalSize;
+        function changeSize() {
+            document.getElementById('animatedBox').style.transform = 'scale(2.2)';
+        }
+        function originalSize() {
+            document.getElementById('animatedBox').style.transform = 'scale(1.5)';
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>

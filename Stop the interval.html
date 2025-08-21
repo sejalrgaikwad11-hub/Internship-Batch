@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stop the interval</title>
+</head>
+
+<body>
+    <script>
+        let count = 0;
+        const myInterval = setInterval(stop, 1000);
+        function stop() {
+            count++;
+            console.log(count);
+
+            if (count === 5) {
+                clearInterval(myInterval);
+                console.log("Counter stopped.");
+            }
+        }
+    </script>
+</body>
+
+</html>

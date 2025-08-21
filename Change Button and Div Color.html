@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<style>
+    body{
+        text-align: center;
+        justify-content: center;
+        justify-items: center;
+    }
+    .dummy{
+        height: 200px;
+        width: 200px;
+        background-color: blueviolet;
+    }
+</style>
+<body>
+    <div>
+        <button class="btn btn-primary mt-5" id="btn">Click Me</button>
+    </div>
+    <div class="dummy mt-5">
+    </div>
+    <script>
+        document.getElementById('btn').onmouseover= changeColor;
+        document.getElementById('btn').onmouseout= change;
+
+        function changeColor(){
+            document.getElementById('btn').style.backgroundColor="green";
+            document.getElementsByClassName('dummy')[0].style.backgroundColor="orange";
+        }
+        function change(){
+            document.getElementById('btn').style.backgroundColor="blue";
+            document.getElementsByClassName('dummy')[0].style.backgroundColor="blueviolet";
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
